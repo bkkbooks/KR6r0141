@@ -1,0 +1,1328 @@
+canonical_identifier: bkk:krp/KR6r0141/T/v1
+canonical_location: https://kanripo.org/bkk/KR6r0141/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 集沙門不應拜俗等事
+  identifiers:
+    krp: KR6r0141
+    cbeta: T52n2108
+    cbeta_old_id: T52n2108
+    authorityid: CA0001504
+    json_key: T2108
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T52/T52n2108.xml
+    old_id: T52n2108
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0141_000-T.yaml, hash: 'sha256:6b9dda2ded7439f84c1e86ee0b1933655e640924f22612c3cad99ec3956bb0a7'}
+  - {seq: 1, filename: KR6r0141_001-T.yaml, hash: 'sha256:622c04ed5a5929e76daa8dd288099358024151c82fcf13ebab38b5e70704f205'}
+  - {seq: 2, filename: KR6r0141_002-T.yaml, hash: 'sha256:a21ae58c8416cbb0f2eb8f9ed0927bb7b78de4112e8fe078313fa1a97e8f3937'}
+  - {seq: 3, filename: KR6r0141_003-T.yaml, hash: 'sha256:ee10799ed012af09399da036319cf33b0984d2fc954152f9056ea71132d468ab'}
+  - {seq: 4, filename: KR6r0141_004-T.yaml, hash: 'sha256:639ba1c23425c12047db7944974dd569a470c7aec4d5578751298db686b5350c'}
+  - {seq: 5, filename: KR6r0141_005-T.yaml, hash: 'sha256:58af136619f3a6ea5f2a09f52d1a0dbeb5bee48259d0e95011ccca6d40a95380'}
+  - {seq: 6, filename: KR6r0141_006-T.yaml, hash: 'sha256:d9faa53a2bf83b15b268f09962cf9723a55be77e0a241e1f22f2d81c529c3aaf'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0141_000-T.markers.yaml, hash: 'sha256:2d550d848c3f66b899d6dc00e71991f13a726bb04eb04719d2313f9e874ca2b9'}
+  - {seq: 1, role: markers, filename: assets/KR6r0141_001-T.markers.yaml, hash: 'sha256:8ec48da84e8242d675308103a4e4d77d0974b56e3045124bd3c17644ff007ba4'}
+  - {seq: 2, role: markers, filename: assets/KR6r0141_002-T.markers.yaml, hash: 'sha256:7df19e0549206f52bf995901056099bbcaaa250ae84d5916047339e08daf1bd4'}
+  - {seq: 3, role: markers, filename: assets/KR6r0141_003-T.markers.yaml, hash: 'sha256:57ba798560d2ae8035477b953005096d3dfef09e89b6274dc9d781ae1988afe8'}
+  - {seq: 4, role: markers, filename: assets/KR6r0141_004-T.markers.yaml, hash: 'sha256:81d5aa3503d265cc861057847b1806b9822409acf8d5c4ab607d3c556aa18753'}
+  - {seq: 5, role: markers, filename: assets/KR6r0141_005-T.markers.yaml, hash: 'sha256:1830fe828d0fa3412aa8d96ab18c790bbd0182d0a7298a92577b0fd105e93f83'}
+  - {seq: 6, role: markers, filename: assets/KR6r0141_006-T.markers.yaml, hash: 'sha256:b3c9185601cc987b1509510f967d3ae71c0ff4924c7a048f071d109e797b6f72'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6r0141_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 集沙門不應拜俗等事序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7192
+  label: 集沙門不應拜俗等事卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 1 故事篇(一-二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 上
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-3
+    span:
+    - body
+    - 16
+    - 16
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-4
+    span:
+    - body
+    - 244
+    - 244
+  label: 晉尚書令何充等執沙門不應敬王者奏
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-5
+    span:
+    - body
+    - 459
+    - 459
+  label: 車騎將軍庾氷為成帝出令沙門致敬詔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-6
+    span:
+    - body
+    - 1526
+    - 1526
+  label: 太尉桓玄與八座桓謙等論道人應致敬事書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-7
+    span:
+    - body
+    - 1828
+    - 1828
+  label: 八座等答桓玄明道人不應致敬事書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-8
+    span:
+    - body
+    - 2106
+    - 2106
+  label: 桓玄與中書令王謐論沙門應致敬事書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-9
+    span:
+    - body
+    - 2170
+    - 2170
+  label: 王謐答桓玄明沙門不應致敬事書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-10
+    span:
+    - body
+    - 2539
+    - 2539
+  label: 桓玄難王謐不應致敬事
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-11
+    span:
+    - body
+    - 3068
+    - 3068
+  label: 王謐答桓玄應致敬難
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-12
+    span:
+    - body
+    - 3079
+    - 3079
+  label: 桓玄初難王謐 王謐初答桓玄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-13
+    span:
+    - body
+    - 3942
+    - 3942
+  label: 桓玄重難王謐
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-14
+    span:
+    - body
+    - 4485
+    - 4485
+  label: 王謐重答桓玄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-15
+    span:
+    - body
+    - 5280
+    - 5280
+  label: 桓玄三難王謐
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-16
+    span:
+    - body
+    - 5673
+    - 5673
+  label: 王謐三答桓玄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-17
+    span:
+    - body
+    - 5853
+    - 5853
+  label: 桓玄與廬山法師慧遠使述沙門不敬王者意書
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-18
+    span:
+    - body
+    - 5986
+    - 5986
+  label: 遠法師答桓太尉
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0141_T_001-mulu-19
+    span:
+    - body
+    - 6901
+    - 6901
+  label: 桓太尉重答遠法師書
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8399
+  label: 集沙門不應拜俗等事卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 下
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-2
+    span:
+    - body
+    - 144
+    - 144
+  label: 晉廬山釋慧遠沙門不敬王者論
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-3
+    span:
+    - body
+    - 161
+    - 161
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-4
+    span:
+    - body
+    - 299
+    - 299
+  label: 1 在家
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-5
+    span:
+    - body
+    - 689
+    - 689
+  label: 2 出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-6
+    span:
+    - body
+    - 986
+    - 986
+  label: 3 求宗不順化
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-7
+    span:
+    - body
+    - 1452
+    - 1452
+  label: 4 體極不兼應
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-8
+    span:
+    - body
+    - 2167
+    - 2167
+  label: 5 神不滅
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-9
+    span:
+    - body
+    - 3588
+    - 3588
+  label: 桓楚許沙門不致禮詔
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-10
+    span:
+    - body
+    - 3679
+    - 3679
+  label: 侍中卞嗣之等執沙門應致敬啟
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-11
+    span:
+    - body
+    - 4295
+    - 4295
+  label: 宋孝武帝抑沙門致拜事
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-12
+    span:
+    - body
+    - 4683
+    - 4683
+  label: 夏赫連勃勃令沙門致拜事
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-13
+    span:
+    - body
+    - 4778
+    - 4778
+  label: 齊武帝論沙門抗禮事
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-14
+    span:
+    - body
+    - 5010
+    - 5010
+  label: 隋煬帝勅沙門致拜事
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0141_T_002-mulu-15
+    span:
+    - body
+    - 5234
+    - 5234
+  label: 洛濱翻經館沙門釋彥琮福田論
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 6668
+  label: 集沙門不應拜俗等事卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 2 聖朝議不拜篇(二-四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 上
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-3
+    span:
+    - body
+    - 19
+    - 19
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-4
+    span:
+    - body
+    - 281
+    - 281
+  label: 今上制沙門等致拜君親勅
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-5
+    span:
+    - body
+    - 482
+    - 482
+  label: 大莊嚴寺僧威秀等上沙門不合拜俗表
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-6
+    span:
+    - body
+    - 1022
+    - 1022
+  label: 西明寺僧道宣等上雍州牧沛王論沙門不應拜俗事啟
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-7
+    span:
+    - body
+    - 1378
+    - 1378
+  label: 上榮國夫人楊氏請論沙門不合拜俗事啟
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-8
+    span:
+    - body
+    - 1820
+    - 1820
+  label: 西明寺僧道宣等序佛教隆替事簡諸宰輔等狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-9
+    span:
+    - body
+    - 4069
+    - 4069
+  label: 中臺司禮太常伯隴西郡王博乂大夫孔志約等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-10
+    span:
+    - body
+    - 4292
+    - 4292
+  label: 司元大常伯竇德玄少常伯張仙壽等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-11
+    span:
+    - body
+    - 4550
+    - 4550
+  label: 司戎少常伯護軍鄭欽泰員外郎秦懷恪等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0141_T_003-mulu-12
+    span:
+    - body
+    - 6516
+    - 6516
+  label: 司刑太常伯城陽縣開國侯劉祥道等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 6639
+  label: 集沙門不應拜俗等事卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 下
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-2
+    span:
+    - body
+    - 381
+    - 381
+  label: 中御府少監護軍高藥尚等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-3
+    span:
+    - body
+    - 593
+    - 593
+  label: 內侍監給事王泉博士胡玄亮等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-4
+    span:
+    - body
+    - 907
+    - 907
+  label: 奉常寺丞劉慶道主簿郝處傑等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-5
+    span:
+    - body
+    - 1085
+    - 1085
+  label: 詳刑寺丞王千石 張道遜等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-6
+    span:
+    - body
+    - 1389
+    - 1389
+  label: 司稼寺卿梁孝仁太倉署令趙行本等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-7
+    span:
+    - body
+    - 1511
+    - 1511
+  label: 外府寺卿韋思齊主簿賈舉等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-8
+    span:
+    - body
+    - 1727
+    - 1727
+  label: 繕工監大監劉審禮監作上官突厥等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-9
+    span:
+    - body
+    - 1746
+    - 1746
+  label: 僧尼
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-10
+    span:
+    - body
+    - 1903
+    - 1903
+  label: 道士 女道士
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-11
+    span:
+    - body
+    - 1949
+    - 1949
+  label: 司成館大司成令狐德棻等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-12
+    span:
+    - body
+    - 2080
+    - 2080
+  label: 司成守宣業范義頵等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-13
+    span:
+    - body
+    - 2302
+    - 2302
+  label: 左衛大將軍張延師等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-14
+    span:
+    - body
+    - 2397
+    - 2397
+  label: 右衛長史崔修業等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-15
+    span:
+    - body
+    - 2704
+    - 2704
+  label: 右驍衛長史王玄策騎曹蕭灌等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-16
+    span:
+    - body
+    - 3432
+    - 3432
+  label: 右武衛長史孝昌縣公徐慶等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-17
+    span:
+    - body
+    - 3732
+    - 3732
+  label: 右威衛將軍李晦等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-18
+    span:
+    - body
+    - 3981
+    - 3981
+  label: 左戎衛大將軍懷寧縣公杜君綽等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-19
+    span:
+    - body
+    - 4145
+    - 4145
+  label: 左金吾衛將軍上柱國開國侯權善才等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-20
+    span:
+    - body
+    - 4236
+    - 4236
+  label: 右奉宸將軍辛弘亮等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-21
+    span:
+    - body
+    - 4275
+    - 4275
+  label: 右春坊主事謝壽等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-22
+    span:
+    - body
+    - 5363
+    - 5363
+  label: 馭僕寺大夫王思泰丞牛玄璋等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-23
+    span:
+    - body
+    - 5543
+    - 5543
+  label: 萬年縣令源誠心等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-24
+    span:
+    - body
+    - 5621
+    - 5621
+  label: 長安縣尉崔道默等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-25
+    span:
+    - body
+    - 5809
+    - 5809
+  label: 沛王府長史皇甫公義文學陳至德等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0141_T_004-mulu-26
+    span:
+    - body
+    - 5983
+    - 5983
+  label: 周王府長史源直心參軍元思敬等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 9260
+  label: 集沙門不應拜俗等事卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 3 聖朝議拜篇(五-六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-2
+    span:
+    - body
+    - 10
+    - 10
+  label: 上
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-3
+    span:
+    - body
+    - 18
+    - 18
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-4
+    span:
+    - body
+    - 564
+    - 564
+  label: 議沙門兼拜狀合三首
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-5
+    span:
+    - body
+    - 573
+    - 573
+  label: 左威衛長史崔安都錄事沈玄明等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-6
+    span:
+    - body
+    - 1437
+    - 1437
+  label: 右清道衛長史李洽等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-7
+    span:
+    - body
+    - 1686
+    - 1686
+  label: 長安縣令張松壽議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-8
+    span:
+    - body
+    - 1974
+    - 1974
+  label: 議沙門致拜狀合二十九首
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-9
+    span:
+    - body
+    - 1985
+    - 1985
+  label: 中臺司列少常伯楊思玄司績大夫楊守拙等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-10
+    span:
+    - body
+    - 2159
+    - 2159
+  label: 司平太常伯閻立本等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-11
+    span:
+    - body
+    - 2360
+    - 2360
+  label: 蘭臺祕閣局郎中李淳風議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-12
+    span:
+    - body
+    - 2642
+    - 2642
+  label: 太常寺博士呂才等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-13
+    span:
+    - body
+    - 3469
+    - 3469
+  label: 司宰寺丞豆盧暕等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-14
+    span:
+    - body
+    - 3715
+    - 3715
+  label: 司衛寺卿楊思儉等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-15
+    span:
+    - body
+    - 4187
+    - 4187
+  label: 司馭寺丞韓處玄等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-16
+    span:
+    - body
+    - 4477
+    - 4477
+  label: 詳刑寺少卿元大士等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-17
+    span:
+    - body
+    - 4660
+    - 4660
+  label: 同文寺丞謝祐等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-18
+    span:
+    - body
+    - 4760
+    - 4760
+  label: 內府監丞柳元貞等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-19
+    span:
+    - body
+    - 4925
+    - 4925
+  label: 司津監李仁方等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-20
+    span:
+    - body
+    - 5094
+    - 5094
+  label: 右武衛兵曹參軍趙崇素等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-21
+    span:
+    - body
+    - 5236
+    - 5236
+  label: 右戎衛長史李義範等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-22
+    span:
+    - body
+    - 5409
+    - 5409
+  label: 右金吾衛將軍薛孤吳仁長史劉文琮等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-23
+    span:
+    - body
+    - 5646
+    - 5646
+  label: 右監門衛中郎將能玄逸等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-24
+    span:
+    - body
+    - 5720
+    - 5720
+  label: 端尹府端尹李寬等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-25
+    span:
+    - body
+    - 5857
+    - 5857
+  label: 左春坊中護賀蘭敏之贊善楊令節等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-26
+    span:
+    - body
+    - 6080
+    - 6080
+  label: 右春坊中護郝處俊贊善楊思正等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-27
+    span:
+    - body
+    - 6291
+    - 6291
+  label: 司更寺丞張約等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-28
+    span:
+    - body
+    - 6433
+    - 6433
+  label: 左典戎衛倉曹王九思等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-29
+    span:
+    - body
+    - 6591
+    - 6591
+  label: 右典戎衛將軍斛斯敬則等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-30
+    span:
+    - body
+    - 6701
+    - 6701
+  label: 左司禦衛長史馬大師等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-31
+    span:
+    - body
+    - 6969
+    - 6969
+  label: 右司禦衛長史崔崇業等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-32
+    span:
+    - body
+    - 7250
+    - 7250
+  label: 左清道衛長史蔣真胄等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-33
+    span:
+    - body
+    - 7322
+    - 7322
+  label: 左崇掖衛長史竇尚義等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-34
+    span:
+    - body
+    - 7433
+    - 7433
+  label: 右崇掖衛長史李行敏等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-35
+    span:
+    - body
+    - 7588
+    - 7588
+  label: 左奉裕衛長史丘神靜等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-36
+    span:
+    - body
+    - 8244
+    - 8244
+  label: 右奉裕衛率韋懷敬等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0141_T_005-mulu-37
+    span:
+    - body
+    - 8452
+    - 8452
+  label: 雍州司功劉仁叡等議狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 5754
+  label: 集沙門不應拜俗等事卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 下
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-2
+    span:
+    - body
+    - 203
+    - 203
+  label: 普光寺沙門玄範質議拜狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-3
+    span:
+    - body
+    - 2025
+    - 2025
+  label: 中臺司禮太常伯隴西王博叉等議奏狀
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-4
+    span:
+    - body
+    - 2068
+    - 2068
+  label: 五百三十九人議請不拜
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-5
+    span:
+    - body
+    - 2437
+    - 2437
+  label: 三百五十四人議請拜
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-6
+    span:
+    - body
+    - 2738
+    - 2738
+  label: 今上停沙門拜君詔
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-7
+    span:
+    - body
+    - 3022
+    - 3022
+  label: 京邑老人程士顒等上請出家子女不拜親表
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-8
+    span:
+    - body
+    - 3319
+    - 3319
+  label: 直東臺憑神德上請依舊僧尼等不拜親表
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-9
+    span:
+    - body
+    - 3753
+    - 3753
+  label: 西明寺僧道宣等重上榮國夫人楊氏請論不合拜親啟
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-10
+    span:
+    - body
+    - 3950
+    - 3950
+  label: 大莊嚴寺僧威秀等上請依內教不拜父母表
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-11
+    span:
+    - body
+    - 4280
+    - 4280
+  label: 玉華宮寺譯經僧靜邁等上僧尼拜親有損表
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-12
+    span:
+    - body
+    - 4537
+    - 4537
+  label: 襄州禪居寺僧崇拔上請僧尼父母同君上不受出家男女拜表
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0141_T_006-mulu-13
+    span:
+    - body
+    - 5082
+    - 5082
+  label: 沙門不應拜俗總論
+  type: mulu
+  level: 1
+hash: sha256:96629fa0b6025392450cc15cc8f81f9fd117c1a57d48a6845ed59c195ddd748b
