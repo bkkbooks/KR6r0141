@@ -19,7 +19,7 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6r0141_000-T.yaml, hash: 'sha256:6b9dda2ded7439f84c1e86ee0b1933655e640924f22612c3cad99ec3956bb0a7'}
+  - {seq: 0, filename: KR6r0141_000-T.yaml, hash: 'sha256:f03ac1d5661da6166dfb2b48d9320d2ea1edb545c25aed76f9565bed06a4c80b'}
   - {seq: 1, filename: KR6r0141_001-T.yaml, hash: 'sha256:622c04ed5a5929e76daa8dd288099358024151c82fcf13ebab38b5e70704f205'}
   - {seq: 2, filename: KR6r0141_002-T.yaml, hash: 'sha256:a21ae58c8416cbb0f2eb8f9ed0927bb7b78de4112e8fe078313fa1a97e8f3937'}
   - {seq: 3, filename: KR6r0141_003-T.yaml, hash: 'sha256:ee10799ed012af09399da036319cf33b0984d2fc954152f9056ea71132d468ab'}
@@ -27,7 +27,7 @@ assets:
   - {seq: 5, filename: KR6r0141_005-T.yaml, hash: 'sha256:58af136619f3a6ea5f2a09f52d1a0dbeb5bee48259d0e95011ccca6d40a95380'}
   - {seq: 6, filename: KR6r0141_006-T.yaml, hash: 'sha256:d9faa53a2bf83b15b268f09962cf9723a55be77e0a241e1f22f2d81c529c3aaf'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6r0141_000-T.markers.yaml, hash: 'sha256:2d550d848c3f66b899d6dc00e71991f13a726bb04eb04719d2313f9e874ca2b9'}
+  - {seq: 0, role: markers, filename: assets/KR6r0141_000-T.markers.yaml, hash: 'sha256:75f6645d2225a20c2fc25db4a4f4c50db21ffb9f9a5abc239b524c199d5fe8d1'}
   - {seq: 1, role: markers, filename: assets/KR6r0141_001-T.markers.yaml, hash: 'sha256:8ec48da84e8242d675308103a4e4d77d0974b56e3045124bd3c17644ff007ba4'}
   - {seq: 2, role: markers, filename: assets/KR6r0141_002-T.markers.yaml, hash: 'sha256:7df19e0549206f52bf995901056099bbcaaa250ae84d5916047339e08daf1bd4'}
   - {seq: 3, role: markers, filename: assets/KR6r0141_003-T.markers.yaml, hash: 'sha256:57ba798560d2ae8035477b953005096d3dfef09e89b6274dc9d781ae1988afe8'}
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6r0141_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 集沙門不應拜俗等事序
@@ -1325,4 +1325,4 @@ table_of_contents:
   label: 沙門不應拜俗總論
   type: mulu
   level: 1
-hash: sha256:96629fa0b6025392450cc15cc8f81f9fd117c1a57d48a6845ed59c195ddd748b
+hash: sha256:a1aae1c92c464878d931122f7805b3c7c07ba45e135a32bcec1abe488568212a
